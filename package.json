@@ -1,0 +1,35 @@
+{
+    "name": "crud",
+    "version": "1.0.0",
+    "description": "- Usuario e senha para acesso administrativo que permite configurar e gerenciar o sistema <br><br>\r   **Email**: \r   ```bash\r   admin@gmail.com\r   ```\r   **Password**:\r   ```bash\r   admin1234\r   ```",
+    "main": "code.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/andremelchior/CRUD.js.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/andremelchior/CRUD.js/issues"
+    },
+    "homepage": "https://github.com/andremelchior/CRUD.js#readme",
+    "dependencies": {
+        "axios": "^1.13.2",
+        "body-parser": "^2.2.0",
+        "cors": "^2.8.5",
+        "express": "^5.1.0",
+        "mysql2": "^3.15.3",
+        "path": "^0.12.7",
+        "promise": "^8.3.0",
+        "url": "^0.11.4"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.5",
+        "typescript": "^5.9.3"
+    }
+}
